@@ -1,1 +1,16 @@
-Q0MgICAgICA9IGdjYwpDRkxBR1MgID0gLU8yIC1zdGQ9YzExIC1XYWxsIC1XZXh0cmEKTERMSUJTICA9IC1sbQoKYWxsOiBzaXNpbQoKc2lzaW06IHNpc2ltLmMKCSQoQ0MpICQoQ0ZMQUdTKSAtbyAkQCBzaXNpbS5jICQoTERMSUJTKQoKdGVzdDogc2lzaW0KCS4vdGVzdC5zaAoKY2xlYW46CglybSAtZiBzaXNpbQoKLlBIT05ZOiBhbGwgdGVzdCBjbGVhbgo=
+CC      = gcc
+CFLAGS  = -O2 -std=c11 -Wall -Wextra
+LDLIBS  = -lm
+
+all: sisim
+
+sisim: sisim.c
+	$(CC) $(CFLAGS) -o $@ sisim.c $(LDLIBS)
+
+test: sisim
+	./test.sh
+
+clean:
+	rm -f sisim
+
+.PHONY: all test clean
