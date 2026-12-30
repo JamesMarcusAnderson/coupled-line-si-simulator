@@ -1,1 +1,75 @@
-IyBjb3VwbGVkLWxpbmUtc2ktc2ltdWxhdG9yCgpBIGZyb20tc2NyYXRjaCBzaWduYWwtaW50ZWdyaXR5IHNpbXVsYXRvciBpbiBwdXJlIEMxMS4gSXQgbW9kZWxzIGEKMTAwIG1tIGNvdXBsZWQgZGlmZmVyZW50aWFsIHBhaXIgYXMgYSBsdW1wZWQgUkxHQyBsYWRkZXIgKDIwMCBzZWdtZW50cykKYW5kIGFkdmFuY2VzIGl0IGluIHRoZSB0aW1lIGRvbWFpbiB3aXRoIGEgc3RhZ2dlcmVkIGxlYXBmcm9nIHNjaGVtZSDigJQKbm8gY29tbWVyY2lhbCBmaWVsZCBzb2x2ZXIsIG5vIHRoaXJkLXBhcnR5IGNvZGUsIG9ubHkgbGlibS4KCkl0IHdhcyB3cml0dGVuIHRvIHNpbXVsYXRlIHRoZSBjaGFubmVsIG9uIHRoZQpbdXNiMi1ocy1zaWduYWwtaW50ZWdyaXR5LWJvYXJkXShodHRwczovL2dpdGh1Yi5jb20vSmFtZXNNYXJjdXNBbmRlcnNvbi91c2IyLWhzLXNpZ25hbC1pbnRlZ3JpdHktYm9hcmQpOgphIDQtbGF5ZXIgVVNCIDIuMCB0ZXN0IGJvYXJkIHdpdGggYSA5MCDOqSBjb250cm9sbGVkLWltcGVkYW5jZQpkaWZmZXJlbnRpYWwgcGFpci4KCiMjIFdoYXQgaXQgZG9lcwoKLSAqKkRlZmF1bHQgcnVuKiog4oCUIGRyaXZlcyB0aGUgcGFpciB3aXRoIGEgYmVoYXZpb3JhbCBUaGV2ZW5pbiBzb3VyY2UKICAowrE0MDAgbVYgcGVyIHNpZGUsIDQ1IM6pIHNvdXJjZSByZXNpc3RhbmNlLCA1MDAgcHMgcmFpc2VkLWNvc2luZQogIGVkZ2VzKSBjYXJyeWluZyBhIFBSQlMtNyBzdHJlYW0gYXQgNDgwIE1icHMsIGludG8gYSA5MSDOqSBkaWZmZXJlbnRpYWwKICBmYXItZW5kIHRlcm1pbmF0aW9uLiBUaGUgZmFyLWVuZCB3YXZlZm9ybSBpcyBmb2xkZWQgaW50byBhbiBleWUKICBkaWFncmFtOyB0aGUgcHJvZ3JhbSBwcmludHMgZXllIGhlaWdodCBhbmQgZXllIHdpZHRoLgotICoqYC4vc2lzaW0gbG9zc2xlc3NgKiog4oCUIHNhbWUgcnVuIHdpdGggUiBhbmQgRyB6ZXJvZWQsIGFzIGEgc2FuaXR5CiAgcmVmZXJlbmNlICh0aGUgZXllIG11c3Qgb3BlbiB3aWRlcikuCi0gKipgLi9zaXNpbSBuZXh0YCoqIOKAlCBhZGRzIGEgdGhpcmQsIHF1aWV0IHNpbmdsZS1lbmRlZCB2aWN0aW0gbGluZQogIGNvdXBsZWQgdG8gdGhlIHBhaXIgYW5kIHByaW50cyBuZWFyLWVuZCBjcm9zc3RhbGsgKE5FWFQpIGluIGRCLgoKIyMgQnVpbGQgYW5kIHRlc3QKCmBgYHNoCm1ha2UgICAgICAgICMgYnVpbGRzIC4vc2lzaW0gd2l0aCBnY2MgLU8yIC1zdGQ9YzExIC1XYWxsIC1XZXh0cmEKbWFrZSB0ZXN0ICAgIyBydW5zIHRlc3Quc2g6IGJhbmQgY2hlY2tzIG9uIGFsbCB0aHJlZSBtb2RlcwpgYGAKCiMjIFBhcmFtZXRlcnMKCnwgUGFyYW1ldGVyIHwgVmFsdWUgfAp8LS0tfC0tLXwKfCBMaW5lIGxlbmd0aCB8IDEwMCBtbSB8CnwgTGFkZGVyIHNlZ21lbnRzIHwgMjAwIHwKfCBMIHNlbGYgLyBtdXR1YWwgfCAzMDYuNyBuSC9tIC8gNjAuMyBuSC9tIHwKfCBDIHRvIGdyb3VuZCAvIG11dHVhbCB8IDk1IHBGL20gLyAxMiBwRi9tIHwKfCBWaWN0aW0gY291cGxpbmcgTCAvIEMgfCAxNSBuSC9tIC8gNiBwRi9tIHwKfCBFZmZlY3RpdmUgUiB8IDYuMCDOqS9tIHwKfCBFZmZlY3RpdmUgRyB8IDAuMDE1IFMvbSAoz4lDwrd0YW4gzrQsIHRhbiDOtCDiiYggMC4wMikgfAp8IERpZmZlcmVudGlhbCBpbXBlZGFuY2UgfCDiiYggOTEgzqkgKFpvZGQg4omIIDQ1LjUgzqkpIHwKfCBEcml2ZXIgfCDCsTQwMCBtVi9zaWRlLCA0NSDOqSwgNTAwIHBzIGVkZ2VzLCBQUkJTLTcgQCA0ODAgTWJwcyB8CnwgRmFyLWVuZCB0ZXJtaW5hdGlvbiB8IDkxIM6pIGRpZmZlcmVudGlhbCB8CgojIyBNZWFzdXJlZCBvdXRwdXQgKGFjdHVhbCBydW4gb2YgdGhpcyBjb2RlKQoKYGBgCiQgLi9zaXNpbQpFWUVfSEVJR0hUX01WPTc3Mi43CkVZRV9XSURUSF9OUz0xLjg0MAoKJCAuL3Npc2ltIGxvc3NsZXNzCkVZRV9IRUlHSFRfTVY9ODA0LjQKRVlFX1dJRFRIX05TPTEuODQwCgokIC4vc2lzaW0gbmV4dApORVhUX0RCPS0yNy41MQpgYGAKClNvIGZvciB0aGUgYXMtZHJhd24gY2hhbm5lbCBnZW9tZXRyeSB0aGUgc2ltdWxhdG9yIHByZWRpY3RzIGFuIGV5ZQpoZWlnaHQgb2YgKio3NzIuNyBtVioqLCBhbiBleWUgd2lkdGggb2YgKioxLjg0MCBucyoqLCBhbmQgbmVhci1lbmQKY3Jvc3N0YWxrIG9mICoq4oiSMjcuNSBkQioqLiBUaGVzZSBhcmUgdGhlIGZpZ3VyZXMgY2l0ZWQgaW4gdGhlIGJvYXJkJ3MKZGVzaWduIGRvY3VtZW50YXRpb24gKGBzaW11bGF0aW9uL1NJLVNJTVVMQVRJT04ubWRgIGluIHRoZSBib2FyZCByZXBvKS4KCiMjIEhvbmVzdCBsaW1pdHMKCi0gVGhlIGRyaXZlciBpcyBhIGJlaGF2aW9yYWwgVGhldmVuaW4gc291cmNlIHVzaW5nIGRhdGFzaGVldC1zdHlsZSBlZGdlCiAgcmF0ZXMgYW5kIG91dHB1dCBpbXBlZGFuY2Ug4oCUIG5vdCBhIHRyYW5zaXN0b3ItbGV2ZWwgb3IgSUJJUyBtb2RlbC4KLSBSIGFuZCBHIGFyZSBlZmZlY3RpdmUgY29uc3RhbnRzIGF0IHRoZSBiYW5kIG9mIGludGVyZXN0OyB0aGVyZSBpcyBubwogIGZyZXF1ZW5jeS1kZXBlbmRlbnQgc2tpbiBlZmZlY3Qgb3IgZGllbGVjdHJpYyBkaXNwZXJzaW9uLgotIExvc3NlcyBjb21lIG9ubHkgZnJvbSB0aGUgZWZmZWN0aXZlIFIgYW5kIEcgdmFsdWVzLgotIFRoZSBtb2RlbCBpcyBhIHVuaWZvcm0gY291cGxlZCBsaW5lOiBjb25uZWN0b3JzLCB2aWFzLCBhbmQgdGhlCiAgYm9hcmQncyBhY3R1YWwgZGlzY29udGludWl0aWVzIGFyZSBub3QgcmVwcmVzZW50ZWQuCg==
+# coupled-line-si-simulator
+
+A from-scratch signal-integrity simulator in pure C11. It models a
+100 mm coupled differential pair as a lumped RLGC ladder (200 segments)
+and advances it in the time domain with a staggered leapfrog scheme —
+no commercial field solver, no third-party code, only libm.
+
+It was written to simulate the channel on the
+[usb2-hs-signal-integrity-board](https://github.com/JamesMarcusAnderson/usb2-hs-signal-integrity-board):
+a 4-layer USB 2.0 test board with a 90 Ω controlled-impedance
+differential pair.
+
+## What it does
+
+- **Default run** — drives the pair with a behavioral Thevenin source
+  (±400 mV per side, 45 Ω source resistance, 500 ps raised-cosine
+  edges) carrying a PRBS-7 stream at 480 Mbps, into a 91 Ω differential
+  far-end termination. The far-end waveform is folded into an eye
+  diagram; the program prints eye height and eye width.
+- **`./sisim lossless`** — same run with R and G zeroed, as a sanity
+  reference (the eye must open wider).
+- **`./sisim next`** — adds a third, quiet single-ended victim line
+  coupled to the pair and prints near-end crosstalk (NEXT) in dB.
+
+## Build and test
+
+```sh
+make        # builds ./sisim with gcc -O2 -std=c11 -Wall -Wextra
+make test   # runs test.sh: band checks on all three modes
+```
+
+## Parameters
+
+| Parameter | Value |
+|---|---|
+| Line length | 100 mm |
+| Ladder segments | 200 |
+| L self / mutual | 306.7 nH/m / 60.3 nH/m |
+| C to ground / mutual | 95 pF/m / 12 pF/m |
+| Victim coupling L / C | 15 nH/m / 6 pF/m |
+| Effective R | 6.0 Ω/m |
+| Effective G | 0.015 S/m (ωC·tan δ, tan δ ≈ 0.02) |
+| Differential impedance | ≈ 91 Ω (Zodd ≈ 45.5 Ω) |
+| Driver | ±400 mV/side, 45 Ω, 500 ps edges, PRBS-7 @ 480 Mbps |
+| Far-end termination | 91 Ω differential |
+
+## Measured output (actual run of this code)
+
+```
+$ ./sisim
+EYE_HEIGHT_MV=772.7
+EYE_WIDTH_NS=1.840
+
+$ ./sisim lossless
+EYE_HEIGHT_MV=804.4
+EYE_WIDTH_NS=1.840
+
+$ ./sisim next
+NEXT_DB=-27.51
+```
+
+So for the as-drawn channel geometry the simulator predicts an eye
+height of **772.7 mV**, an eye width of **1.840 ns**, and near-end
+crosstalk of **−27.5 dB**. These are the figures cited in the board's
+design documentation (`simulation/SI-SIMULATION.md` in the board repo).
+
+## Honest limits
+
+- The driver is a behavioral Thevenin source using datasheet-style edge
+  rates and output impedance — not a transistor-level or IBIS model.
+- R and G are effective constants at the band of interest; there is no
+  frequency-dependent skin effect or dielectric dispersion.
+- Losses come only from the effective R and G values.
+- The model is a uniform coupled line: connectors, vias, and the
+  board's actual discontinuities are not represented.
