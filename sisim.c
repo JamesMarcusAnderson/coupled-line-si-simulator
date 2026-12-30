@@ -1,1 +1,337 @@
-LyoKICogc2lzaW0uYyAtIHRpbWUtZG9tYWluIHNpZ25hbC1pbnRlZ3JpdHkgc2ltdWxhdG9yIChzaW5nbGUgQzExIGZpbGUpCiAqCiAqIE1FVEhPRAogKiBBIDEwMCBtbSBjb3VwbGVkIGRpZmZlcmVudGlhbCBwYWlyIChsaW5lcyBQIGFuZCBOKSBpcyBtb2RlbGxlZCBhcyBhCiAqIEstY29uZHVjdG9yIGx1bXBlZCBSTEdDIGxhZGRlciB3aXRoIE5TRUcgPSAyMDAgc2VyaWVzIHNlZ21lbnRzLgogKiBFYWNoIHNlZ21lbnQgaGFzIGEgS3hLIGluZHVjdGFuY2UgbWF0cml4IChzZWxmICsgbXV0dWFsKS4gRWFjaCBub2RlIGhhcwogKiBhIEt4SyBjYXBhY2l0YW5jZSBtYXRyaXggKHNlbGYtdG8tZ3JvdW5kICsgbGluZS10by1saW5lIGNvdXBsaW5nKSBhbmQgYQogKiBzaHVudCBjb25kdWN0YW5jZS4gVGhlIGxhZGRlciBpcyBhZHZhbmNlZCB3aXRoIGEgc3RhZ2dlcmVkIChsZWFwZnJvZykKICogZXhwbGljaXQgc2NoZW1lOiBicmFuY2ggY3VycmVudHMgc2l0IGF0IGhhbGYgc3RlcHMsIG5vZGUgdm9sdGFnZXMgYXQKICogZnVsbCBzdGVwcy4KICogRHJpdmVyOiBUaGV2ZW5pbiBzb3VyY2UgcGVyIGxpbmUgYXQgbm9kZSAwIChQOiArMC40IFYgeCBsZXZlbCwgNDUgb2htOwogKiBOOiAtMC40IFYgeCBsZXZlbCwgNDUgb2htKS4gVGhlIGxldmVsIGlzIGEgUFJCUy03IE5SWiBzdHJlYW0KICogKHheNyArIHheNiArIDEpIGF0IDQ4MCBNYi9zIHdpdGggNTAwIHBzIHJhaXNlZC1jb3NpbmUgZWRnZXMuCiAqIEZhciBlbmQ6IDkxIG9obSBkaWZmZXJlbnRpYWwgcmVzaXN0b3IgYmV0d2VlbiBQIGFuZCBOLgogKiBFeWU6IHRoZSBmYXItZW5kIGRpZmZlcmVudGlhbCB2b2x0YWdlIGlzIGZvbGRlZCBtb2R1bG8gdGhlIFVJIG9uIGEKICogMTAgcHMgcGhhc2UgZ3JpZC4gUGVyIHBoYXNlIGJpbiwgZXllID0gbWluKG9uZXMpIC0gbWF4KHplcm9zKS4gRXllCiAqIGhlaWdodCBpcyB0aGUgYmVzdCBiaW4gaW4gdGhlIGNlbnRyYWwgNDAtNjAlIHdpbmRvdy4gRXllIHdpZHRoIGlzIHRoZQogKiBjb250aWd1b3VzIG9wZW4gc3BhbiBhcm91bmQgdGhhdCBiaW4uCiAqIE5FWFQgbW9kZTogYSB0aGlyZCBzaW5nbGUtZW5kZWQgdmljdGltIGxpbmUsIGNvdXBsZWQgdG8gUCwgaXMgaGVsZAogKiBxdWlldCBhbmQgdGVybWluYXRlZCB3aXRoIDUwIG9obSB0byBncm91bmQgYXQgYm90aCBlbmRzLiBORVhUIGlzIHRoZQogKiBwZWFrIG5lYXItZW5kIHZpY3RpbSB2b2x0YWdlIHJlbGF0aXZlIHRvIHRoZSAwLjQgViBhZ2dyZXNzb3IgYW1wbGl0dWRlLAogKiBpbiBkQi4KICoKICogU0lNUExJRklDQVRJT05TCiAqIC0gUiBhbmQgRyBhcmUgZWZmZWN0aXZlIGNvbnN0YW50IHZhbHVlcyBhdCB0aGUgYmFuZCBvZiBpbnRlcmVzdC4KICogVGhlcmUgaXMgbm8gZnJlcXVlbmN5LWRlcGVuZGVudCBza2luIGVmZmVjdCBvciBkaWVsZWN0cmljIGRpc3BlcnNpb24uCiAqIC0gVGhlIGRyaXZlciBpcyBhbiBpZGVhbCBUaGV2ZW5pbiBzb3VyY2Ugd2l0aCBmaXhlZCBzZXJpZXMgcmVzaXN0YW5jZS4KICogLSBMb3NzZXMgY29tZSBvbmx5IGZyb20gdGhlIGVmZmVjdGl2ZSBSIGFuZCBHIHZhbHVlcy4KICoKICogUEVSLVVOSVQtTEVOR1RIIFBBUkFNRVRFUlMgKG1pY3Jvc3RyaXAgcGFpciBvbiBGUi00LCBlcl9lZmYgfiAyLjYpCiAqIExfU0VMRiAzMDYuNyBuSC9tLCBMX01VVCA2MC4zIG5IL20sIENfR05EIDk1IHBGL20sIENfTVVUIDEyIHBGL20KICogLT4gWm9kZCB+IDQ1LjUgb2htLCBaZGlmZiB+IDkxIG9obQogKiBMVl9NVVQgMTUgbkgvbSwgQ1ZfTVVUIDYgcEYvbSAodmljdGltIGNvdXBsaW5nKQogKiBSX0VGRiA2LjAgb2htL20sIEdfRUZGIDAuMDE1IFMvbSAob21lZ2EqQyp0YW4oZGVsdGEpLCB0YW4oZGVsdGEpIH4gMC4wMikKICoKICogTk9URSAoaW50ZWdyYXRpb24gZml4LCBhcHBsaWVkIHdoZW4gdGhpcyBjb2RlIHdhcyBjb21waWxlZCBhbmQgcnVuKToKICogdGhlIG9yaWdpbmFsIGRyYWZ0IG5ldmVyIGFjY3VtdWxhdGVkIHRoZSBORVhUIHBlYWsgKGl0IHN0b3JlZCAwLjApOwogKiB0aGUgdGhyZWUgbGluZXMgbWFya2VkIEZJWCBiZWxvdyB3aXJlIHRoZSBydW5uaW5nIHBlYWsgdGhyb3VnaC4KICovCgojaW5jbHVkZSA8bWF0aC5oPgojaW5jbHVkZSA8c3RkaW8uaD4KI2luY2x1ZGUgPHN0cmluZy5oPgoKI2RlZmluZSBMRU5fTSAwLjEwMAojZGVmaW5lIE5TRUcgMjAwCiNkZWZpbmUgRFogKExFTl9NIC8gTlNFRykKI2RlZmluZSBMX1NFTEYgMzA2LjdlLTkKI2RlZmluZSBMX01VVCA2MC4zZS05CiNkZWZpbmUgQ19HTkQgOTVlLTEyCiNkZWZpbmUgQ19NVVQgMTJlLTEyCiNkZWZpbmUgTFZfTVVUIDE1ZS05CiNkZWZpbmUgQ1ZfTVVUIDZlLTEyCiNkZWZpbmUgUl9FRkYgNi4wCiNkZWZpbmUgR19FRkYgMC4wMTUKI2RlZmluZSBSX1NSQyA0NS4wCiNkZWZpbmUgUl9WSUNUIDUwLjAKI2RlZmluZSBSX0RJRkZfVEVSTSA5MS4wCiNkZWZpbmUgVl9TSURFIDAuNAojZGVmaW5lIFRfRURHRSA1MDBlLTEyCiNkZWZpbmUgQklUUkFURSA0ODBlNgojZGVmaW5lIFVJICgxLjAgLyBCSVRSQVRFKQojZGVmaW5lIERUIDFlLTEyCiNkZWZpbmUgTkJJVFMgMzAwCiNkZWZpbmUgU0VUVExFX0JJVFMgNjAKI2RlZmluZSBCSU5fVyAxMGUtMTIKI2RlZmluZSBOQklOUyAyNTYKI2RlZmluZSBQSV9EIDMuMTQxNTkyNjUzNTg5NzkzMjM4NDYKCnR5cGVkZWYgc3RydWN0IHsKICAgIGludCBLOwogICAgZG91YmxlIExpbnZbM11bM107CiAgICBkb3VibGUgQ21pZFszXVszXTsKICAgIGRvdWJsZSBDZW5kWzNdWzNdOwogICAgZG91YmxlIFJzZWc7CiAgICBkb3VibGUgR3NlZzsKfSBMYWRkZXI7Cgp0eXBlZGVmIHN0cnVjdCB7CiAgICBkb3VibGUgZXllSDsKICAgIGRvdWJsZSBleWVXOwogICAgZG91YmxlIG5leHRQZWFrOwp9IFJlc3VsdDsKCnN0YXRpYyBkb3VibGUgZ19uZXh0X3BlYWs7IC8qIEZJWDogcnVubmluZyBORVhUIHBlYWsgKi8KCnN0YXRpYyBpbnQgaW52X24oaW50IG4sIGNvbnN0IGRvdWJsZSBhWzNdWzNdLCBkb3VibGUgb1szXVszXSkKewogICAgZG91YmxlIG1bM11bNl07CiAgICBpbnQgaSwgaiwgaywgcDsKICAgIGZvciAoaSA9IDA7IGkgPCAzOyBpKyspCiAgICAgICAgZm9yIChqID0gMDsgaiA8IDM7IGorKykKICAgICAgICAgICAgb1tpXVtqXSA9IDAuMDsKICAgIGZvciAoaSA9IDA7IGkgPCBuOyBpKyspCiAgICAgICAgZm9yIChqID0gMDsgaiA8IDIgKiBuOyBqKyspCiAgICAgICAgICAgIG1baV1bal0gPSAoaiA8IG4pID8gYVtpXVtqXSA6ICgoaiAtIG4gPT0gaSkgPyAxLjAgOiAwLjApOwogICAgZm9yIChrID0gMDsgayA8IG47IGsrKykgewogICAgICAgIHAgPSBrOwogICAgICAgIGZvciAoaSA9IGsgKyAxOyBpIDwgbjsgaSsrKQogICAgICAgICAgICBpZiAoZmFicyhtW2ldW2tdKSA+IGZhYnMobVtwXVtrXSkpCiAgICAgICAgICAgICAgICBwID0gaTsKICAgICAgICBpZiAoZmFicyhtW3BdW2tdKSA8IDFlLTMwMCkKICAgICAgICAgICAgcmV0dXJuIC0xOwogICAgICAgIGlmIChwICE9IGspCiAgICAgICAgICAgIGZvciAoaiA9IDA7IGogPCAyICogbjsgaisrKSB7CiAgICAgICAgICAgICAgICBkb3VibGUgdCA9IG1ba11bal07CiAgICAgICAgICAgICAgICBtW2tdW2pdID0gbVtwXVtqXTsKICAgICAgICAgICAgICAgIG1bcF1bal0gPSB0OwogICAgICAgICAgICB9CiAgICAgICAgewogICAgICAgICAgICBkb3VibGUgZCA9IG1ba11ba107CiAgICAgICAgICAgIGZvciAoaiA9IDA7IGogPCAyICogbjsgaisrKQogICAgICAgICAgICAgICAgbVtrXVtqXSAvPSBkOwogICAgICAgIH0KICAgICAgICBmb3IgKGkgPSAwOyBpIDwgbjsgaSsrKQogICAgICAgICAgICBpZiAoaSAhPSBrKSB7CiAgICAgICAgICAgICAgICBkb3VibGUgZiA9IG1baV1ba107CiAgICAgICAgICAgICAgICBmb3IgKGogPSAwOyBqIDwgMiAqIG47IGorKykKICAgICAgICAgICAgICAgICAgICBtW2ldW2pdIC09IGYgKiBtW2tdW2pdOwogICAgICAgICAgICB9CiAgICB9CiAgICBmb3IgKGkgPSAwOyBpIDwgbjsgaSsrKQogICAgICAgIGZvciAoaiA9IDA7IGogPCBuOyBqKyspCiAgICAgICAgICAgIG9baV1bal0gPSBtW2ldW24gKyBqXTsKICAgIHJldHVybiAwOwp9CgpzdGF0aWMgdm9pZCBidWlsZChMYWRkZXIgKmxkLCBpbnQgSywgZG91YmxlIFIsIGRvdWJsZSBHKQp7CiAgICBkb3VibGUgTG1bM11bM10gPSB7ezB9fTsKICAgIGRvdWJsZSBDbVszXVszXSA9IHt7MH19OwogICAgZG91YmxlIExzWzNdWzNdID0ge3swfX07CiAgICBkb3VibGUgQ3NbM11bM10gPSB7ezB9fTsKICAgIGRvdWJsZSBDaFszXVszXSA9IHt7MH19OwogICAgaW50IGksIGo7CiAgICBsZC0+SyA9IEs7CiAgICBMbVswXVswXSA9IExfU0VMRjsKICAgIExtWzFdWzFdID0gTF9TRUxGOwogICAgTG1bMF1bMV0gPSBMbVsxXVswXSA9IExfTVVUOwogICAgQ21bMF1bMF0gPSBDX0dORCArIENfTVVUICsgKEsgPT0gMyA/IENWX01VVCA6IDAuMCk7CiAgICBDbVsxXVsxXSA9IENfR05EICsgQ19NVVQ7CiAgICBDbVswXVsxXSA9IENtWzFdWzBdID0gLUNfTVVUOwogICAgaWYgKEsgPT0gMykgewogICAgICAgIExtWzJdWzJdID0gTF9TRUxGOwogICAgICAgIExtWzBdWzJdID0gTG1bMl1bMF0gPSBMVl9NVVQ7CiAgICAgICAgQ21bMl1bMl0gPSBDX0dORCArIENWX01VVDsKICAgICAgICBDbVswXVsyXSA9IENtWzJdWzBdID0gLUNWX01VVDsKICAgIH0KICAgIGZvciAoaSA9IDA7IGkgPCBLOyBpKyspCiAgICAgICAgZm9yIChqID0gMDsgaiA8IEs7IGorKykgewogICAgICAgICAgICBMc1tpXVtqXSA9IExtW2ldW2pdICogRFo7CiAgICAgICAgICAgIENzW2ldW2pdID0gQ21baV1bal0gKiBEWjsKICAgICAgICAgICAgQ2hbaV1bal0gPSBDbVtpXVtqXSAqIERaICogMC41OwogICAgICAgIH0KICAgIGludl9uKEssIExzLCBsZC0+TGludik7CiAgICBpbnZfbihLLCBDcywgbGQtPkNtaWQpOwogICAgaW52X24oSywgQ2gsIGxkLT5DZW5kKTsKICAgIGxkLT5Sc2VnID0gUiAqIERaOwogICAgbGQtPkdzZWcgPSBHICogRFo7Cn0KCnN0YXRpYyBkb3VibGUgbGV2ZWxfYXQoY29uc3QgaW50ICpiaXRzLCBkb3VibGUgdCkKewogICAgbG9uZyBrID0gKGxvbmcpZmxvb3IodCAvIFVJKTsKICAgIGludCBjdXIsIHByZXY7CiAgICBkb3VibGUgdGF1LCBzOwogICAgaWYgKGsgPCAwKQogICAgICAgIGsgPSAwOwogICAgaWYgKGsgPiBOQklUUykKICAgICAgICBrID0gTkJJVFM7CiAgICBjdXIgPSBiaXRzW2tdOwogICAgcHJldiA9IChrID4gMCkgPyBiaXRzW2sgLSAxXSA6IGN1cjsKICAgIHRhdSA9IHQgLSAoZG91YmxlKWsgKiBVSTsKICAgIGlmICh0YXUgPCBUX0VER0UpIHsKICAgICAgICBzID0gMC41IC0gMC41ICogY29zKFBJX0QgKiB0YXUgLyBUX0VER0UpOwogICAgICAgIHJldHVybiBwcmV2ICsgKGN1ciAtIHByZXYpICogczsKICAgIH0KICAgIHJldHVybiAoZG91YmxlKWN1cjsKfQoKc3RhdGljIFJlc3VsdCBzaW11bGF0ZShpbnQgSywgZG91YmxlIFIsIGRvdWJsZSBHKQp7CiAgICBzdGF0aWMgZG91YmxlIElbM11bTlNFR107CiAgICBzdGF0aWMgZG91YmxlIFZbM11bTlNFRyArIDFdOwogICAgc3RhdGljIGRvdWJsZSBocG9zW05CSU5TXSwgaG5lZ1tOQklOU10sIGVoW05CSU5TXTsKICAgIHN0YXRpYyBpbnQgYml0c1tOQklUUyArIDFdOwogICAgTGFkZGVyIGxkOwogICAgUmVzdWx0IHJlczsKICAgIHVuc2lnbmVkIHMgPSAweDdGdTsKICAgIGxvbmcgbiwgbnN0ZXBzOwogICAgZG91YmxlIHRkOwogICAgaW50IGIsIGksIGosIHNlZywgbm47CiAgICBtZW1zZXQoSSwgMCwgc2l6ZW9mIEkpOwogICAgbWVtc2V0KFYsIDAsIHNpemVvZiBWKTsKICAgIGdfbmV4dF9wZWFrID0gMC4wOyAvKiBGSVg6IHJlc2V0ICovCiAgICBmb3IgKGIgPSAwOyBiIDwgTkJJTlM7IGIrKykgewogICAgICAgIGhwb3NbYl0gPSAxZTk7CiAgICAgICAgaG5lZ1tiXSA9IC0xZTk7CiAgICB9CiAgICBmb3IgKGIgPSAwOyBiIDw9IE5CSVRTOyBiKyspIHsKICAgICAgICB1bnNpZ25lZCBuYiA9ICgocyA+PiA2KSBeIChzID4+IDUpKSAmIDF1OwogICAgICAgIHMgPSAoKHMgPDwgMSkgfCBuYikgJiAweDdGdTsKICAgICAgICBiaXRzW2JdID0gbmIgPyAxIDogLTE7CiAgICB9CiAgICBidWlsZCgmbGQsIEssIFIsIEcpOwogICAgdGQgPSBMRU5fTSAqIHNxcnQoKExfU0VMRiAtIExfTVVUKSAqIChDX0dORCArIDIuMCAqIENfTVVUKSk7CiAgICBuc3RlcHMgPSAobG9uZykoKE5CSVRTICogVUkgKyB0ZCArIDFlLTkpIC8gRFQpOwogICAgZm9yIChuID0gMDsgbiA8IG5zdGVwczsgbisrKSB7CiAgICAgICAgZG91YmxlIHQgPSAoZG91YmxlKW4gKiBEVDsKICAgICAgICBkb3VibGUgbGV2ID0gbGV2ZWxfYXQoYml0cywgdCk7CiAgICAgICAgZG91YmxlIHZzWzNdID0ge1ZfU0lERSAqIGxldiwgLVZfU0lERSAqIGxldiwgMC4wfTsKICAgICAgICBkb3VibGUgcnNbM10gPSB7Ul9TUkMsIFJfU1JDLCBSX1ZJQ1R9OwogICAgICAgIGRvdWJsZSBsb2FkWzNdID0gezAuMCwgMC4wLCAwLjB9OwogICAgICAgIGRvdWJsZSBpcDsKICAgICAgICBmb3IgKHNlZyA9IDA7IHNlZyA8IE5TRUc7IHNlZysrKSB7CiAgICAgICAgICAgIGRvdWJsZSByaHNbM10sIGRJWzNdOwogICAgICAgICAgICBmb3IgKGkgPSAwOyBpIDwgSzsgaSsrKQogICAgICAgICAgICAgICAgcmhzW2ldID0gKFZbaV1bc2VnXSAtIFZbaV1bc2VnICsgMV0pIC0gbGQuUnNlZyAqIElbaV1bc2VnXTsKICAgICAgICAgICAgZm9yIChpID0gMDsgaSA8IEs7IGkrKykgewogICAgICAgICAgICAgICAgZG91YmxlIGQgPSAwLjA7CiAgICAgICAgICAgICAgICBmb3IgKGogPSAwOyBqIDwgSzsgaisrKQogICAgICAgICAgICAgICAgICAgIGQgKz0gbGQuTGludltpXVtqXSAqIHJoc1tqXTsKICAgICAgICAgICAgICAgIGRJW2ldID0gZDsKICAgICAgICAgICAgfQogICAgICAgICAgICBmb3IgKGkgPSAwOyBpIDwgSzsgaSsrKQogICAgICAgICAgICAgICAgSVtpXVtzZWddICs9IERUICogZElbaV07CiAgICAgICAgfQogICAgICAgIGlmIChLID49IDIpIHsKICAgICAgICAgICAgaXAgPSAoVlswXVtOU0VHXSAtIFZbMV1bTlNFR10pIC8gUl9ESUZGX1RFUk07CiAgICAgICAgICAgIGxvYWRbMF0gPSBpcDsKICAgICAgICAgICAgbG9hZFsxXSA9IC1pcDsKICAgICAgICB9CiAgICAgICAgaWYgKEsgPT0gMykKICAgICAgICAgICAgbG9hZFsyXSA9IFZbMl1bTlNFR10gLyBSX1ZJQ1Q7CiAgICAgICAgZm9yIChubiA9IDA7IG5uIDw9IE5TRUc7IG5uKyspIHsKICAgICAgICAgICAgZG91YmxlIGlualszXSwgZHZbM107CiAgICAgICAgICAgIGludCBlbmQgPSAobm4gPT0gMCB8fCBubiA9PSBOU0VHKTsKICAgICAgICAgICAgZG91YmxlIGcgPSBlbmQgPyAwLjUgKiBsZC5Hc2VnIDogbGQuR3NlZzsKICAgICAgICAgICAgZG91YmxlICgqQ2kpWzNdID0gZW5kID8gbGQuQ2VuZCA6IGxkLkNtaWQ7CiAgICAgICAgICAgIGZvciAoaSA9IDA7IGkgPCBLOyBpKyspIHsKICAgICAgICAgICAgICAgIGRvdWJsZSBJaW4gPSAobm4gPT0gMCkgPyAodnNbaV0gLSBWW2ldWzBdKSAvIHJzW2ldCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDogSVtpXVtubiAtIDFdOwogICAgICAgICAgICAgICAgZG91YmxlIElvdXQgPSAobm4gPT0gTlNFRykgPyBsb2FkW2ldIDogSVtpXVtubl07CiAgICAgICAgICAgICAgICBpbmpbaV0gPSBJaW4gLSBJb3V0IC0gZyAqIFZbaV1bbm5dOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGZvciAoaSA9IDA7IGkgPCBLOyBpKyspIHsKICAgICAgICAgICAgICAgIGRvdWJsZSBzdW0gPSAwLjA7CiAgICAgICAgICAgICAgICBmb3IgKGogPSAwOyBqIDwgSzsgaisrKQogICAgICAgICAgICAgICAgICAgIHN1bSArPSBDaVtpXVtqXSAqIGlualtqXTsKICAgICAgICAgICAgICAgIGR2W2ldID0gRFQgKiBzdW07CiAgICAgICAgICAgIH0KICAgICAgICAgICAgZm9yIChpID0gMDsgaSA8IEs7IGkrKykKICAgICAgICAgICAgICAgIFZbaV1bbm5dICs9IGR2W2ldOwogICAgICAgIH0KICAgICAgICBpZiAoSyA9PSAzKSB7CiAgICAgICAgICAgIGRvdWJsZSBhID0gZmFicyhWWzJdWzBdKTsKICAgICAgICAgICAgaWYgKGEgPiBnX25leHRfcGVhaykgZ19uZXh0X3BlYWsgPSBhOyAvKiBGSVg6IGFjY3VtdWxhdGUgcGVhayAqLwogICAgICAgIH0KICAgICAgICB7CiAgICAgICAgICAgIGRvdWJsZSB1ID0gdCAtIHRkOwogICAgICAgICAgICBpZiAodSA+PSAwLjApIHsKICAgICAgICAgICAgICAgIGxvbmcga2sgPSAobG9uZylmbG9vcih1IC8gVUkpOwogICAgICAgICAgICAgICAgaWYgKGtrID49IFNFVFRMRV9CSVRTICYmIGtrIDwgTkJJVFMgLSAxKSB7CiAgICAgICAgICAgICAgICAgICAgZG91YmxlIHBoID0gdSAtIChkb3VibGUpa2sgKiBVSTsKICAgICAgICAgICAgICAgICAgICBpbnQgYmluID0gKGludCkocGggLyBCSU5fVyk7CiAgICAgICAgICAgICAgICAgICAgZG91YmxlIHZkID0gVlswXVtOU0VHXSAtIFZbMV1bTlNFR107CiAgICAgICAgICAgICAgICAgICAgaWYgKGJpbiA+PSBOQklOUykKICAgICAgICAgICAgICAgICAgICAgICAgYmluID0gTkJJTlMgLSAxOwogICAgICAgICAgICAgICAgICAgIGlmIChiaXRzW2trXSA+IDApIHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHZkIDwgaHBvc1tiaW5dKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaHBvc1tiaW5dID0gdmQ7CiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHZkID4gaG5lZ1tiaW5dKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgaG5lZ1tiaW5dID0gdmQ7CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQogICAgcmVzLm5leHRQZWFrID0gZ19uZXh0X3BlYWs7IC8qIEZJWDogcmVwb3J0IHRoZSBhY2N1bXVsYXRlZCBwZWFrICovCiAgICBmb3IgKGIgPSAwOyBiIDwgTkJJTlM7IGIrKykKICAgICAgICBlaFtiXSA9IChocG9zW2JdIDwgMWU4ICYmIGhuZWdbYl0gPiAtMWU4KSA/IGhwb3NbYl0gLSBobmVnW2JdIDogMC4wOwogICAgewogICAgICAgIGludCBsbyA9IChpbnQpKDAuNCAqIFVJIC8gQklOX1cpOwogICAgICAgIGludCBoaSA9IChpbnQpKDAuNiAqIFVJIC8gQklOX1cpOwogICAgICAgIGludCBiZXN0LCBsZWZ0LCByaWdodDsKICAgICAgICBpZiAoaGkgPj0gTkJJTlMpCiAgICAgICAgICAgIGhpID0gTkJJTlMgLSAxOwogICAgICAgIGJlc3QgPSBsbzsKICAgICAgICBmb3IgKGIgPSBsbzsgYiA8PSBoaTsgYisrKQogICAgICAgICAgICBpZiAoZWhbYl0gPiBlaFtiZXN0XSkKICAgICAgICAgICAgICAgIGJlc3QgPSBiOwogICAgICAgIHJlcy5leWVIID0gZWhbYmVzdF07CiAgICAgICAgaWYgKGVoW2Jlc3RdID4gMC4wKSB7CiAgICAgICAgICAgIGxlZnQgPSBiZXN0OwogICAgICAgICAgICB3aGlsZSAobGVmdCA+IDAgJiYgZWhbbGVmdCAtIDFdID4gMC4wKQogICAgICAgICAgICAgICAgbGVmdC0tOwogICAgICAgICAgICByaWdodCA9IGJlc3Q7CiAgICAgICAgICAgIHdoaWxlIChyaWdodCA8IE5CSU5TIC0gMSAmJiBlaFtyaWdodCArIDFdID4gMC4wKQogICAgICAgICAgICAgICAgcmlnaHQrKzsKICAgICAgICAgICAgcmVzLmV5ZVcgPSAoZG91YmxlKShyaWdodCAtIGxlZnQgKyAxKSAqIEJJTl9XOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHJlcy5leWVXID0gMC4wOwogICAgICAgIH0KICAgIH0KICAgIHJldHVybiByZXM7Cn0KCmludCBtYWluKGludCBhcmdjLCBjaGFyICoqYXJndikKewogICAgaW50IG5leHQgPSAwLCBsb3NzbGVzcyA9IDAsIGE7CiAgICBkb3VibGUgUiwgRzsKICAgIFJlc3VsdCByOwogICAgZm9yIChhID0gMTsgYSA8IGFyZ2M7IGErKykgewogICAgICAgIGlmIChzdHJjbXAoYXJndlthXSwgIm5leHQiKSA9PSAwKQogICAgICAgICAgICBuZXh0ID0gMTsKICAgICAgICBlbHNlIGlmIChzdHJjbXAoYXJndlthXSwgImxvc3NsZXNzIikgPT0gMCkKICAgICAgICAgICAgbG9zc2xlc3MgPSAxOwogICAgICAgIGVsc2UgewogICAgICAgICAgICBmcHJpbnRmKHN0ZGVyciwgInVzYWdlOiAlcyBbbmV4dF0gW2xvc3NsZXNzXVxuIiwgYXJndlswXSk7CiAgICAgICAgICAgIHJldHVybiAxOwogICAgICAgIH0KICAgIH0KICAgIFIgPSBsb3NzbGVzcyA/IDAuMCA6IFJfRUZGOwogICAgRyA9IGxvc3NsZXNzID8gMC4wIDogR19FRkY7CiAgICBpZiAobmV4dCkgewogICAgICAgIHIgPSBzaW11bGF0ZSgzLCBSLCBHKTsKICAgICAgICBwcmludGYoIk5FWFRfREI9JS4yZlxuIiwKICAgICAgICAgICAgICAgMjAuMCAqIGxvZzEwKChyLm5leHRQZWFrID4gMWUtMTUgPyByLm5leHRQZWFrIDogMWUtMTUpIC8gVl9TSURFKSk7CiAgICB9IGVsc2UgewogICAgICAgIHIgPSBzaW11bGF0ZSgyLCBSLCBHKTsKICAgICAgICBwcmludGYoIkVZRV9IRUlHSFRfTVY9JS4xZlxuIiwgci5leWVIICogMTAwMC4wKTsKICAgICAgICBwcmludGYoIkVZRV9XSURUSF9OUz0lLjNmXG4iLCByLmV5ZVcgKiAxZTkpOwogICAgfQogICAgcmV0dXJuIDA7Cn0K
+/*
+ * sisim.c - time-domain signal-integrity simulator (single C11 file)
+ *
+ * METHOD
+ * A 100 mm coupled differential pair (lines P and N) is modelled as a
+ * K-conductor lumped RLGC ladder with NSEG = 200 series segments.
+ * Each segment has a KxK inductance matrix (self + mutual). Each node has
+ * a KxK capacitance matrix (self-to-ground + line-to-line coupling) and a
+ * shunt conductance. The ladder is advanced with a staggered (leapfrog)
+ * explicit scheme: branch currents sit at half steps, node voltages at
+ * full steps.
+ * Driver: Thevenin source per line at node 0 (P: +0.4 V x level, 45 ohm;
+ * N: -0.4 V x level, 45 ohm). The level is a PRBS-7 NRZ stream
+ * (x^7 + x^6 + 1) at 480 Mb/s with 500 ps raised-cosine edges.
+ * Far end: 91 ohm differential resistor between P and N.
+ * Eye: the far-end differential voltage is folded modulo the UI on a
+ * 10 ps phase grid. Per phase bin, eye = min(ones) - max(zeros). Eye
+ * height is the best bin in the central 40-60% window. Eye width is the
+ * contiguous open span around that bin.
+ * NEXT mode: a third single-ended victim line, coupled to P, is held
+ * quiet and terminated with 50 ohm to ground at both ends. NEXT is the
+ * peak near-end victim voltage relative to the 0.4 V aggressor amplitude,
+ * in dB.
+ *
+ * SIMPLIFICATIONS
+ * - R and G are effective constant values at the band of interest.
+ * There is no frequency-dependent skin effect or dielectric dispersion.
+ * - The driver is an ideal Thevenin source with fixed series resistance.
+ * - Losses come only from the effective R and G values.
+ *
+ * PER-UNIT-LENGTH PARAMETERS (microstrip pair on FR-4, er_eff ~ 2.6)
+ * L_SELF 306.7 nH/m, L_MUT 60.3 nH/m, C_GND 95 pF/m, C_MUT 12 pF/m
+ * -> Zodd ~ 45.5 ohm, Zdiff ~ 91 ohm
+ * LV_MUT 15 nH/m, CV_MUT 6 pF/m (victim coupling)
+ * R_EFF 6.0 ohm/m, G_EFF 0.015 S/m (omega*C*tan(delta), tan(delta) ~ 0.02)
+ *
+ * NOTE (integration fix, applied when this code was compiled and run):
+ * the original draft never accumulated the NEXT peak (it stored 0.0);
+ * the three lines marked FIX below wire the running peak through.
+ */
+
+#include <math.h>
+#include <stdio.h>
+#include <string.h>
+
+#define LEN_M 0.100
+#define NSEG 200
+#define DZ (LEN_M / NSEG)
+#define L_SELF 306.7e-9
+#define L_MUT 60.3e-9
+#define C_GND 95e-12
+#define C_MUT 12e-12
+#define LV_MUT 15e-9
+#define CV_MUT 6e-12
+#define R_EFF 6.0
+#define G_EFF 0.015
+#define R_SRC 45.0
+#define R_VICT 50.0
+#define R_DIFF_TERM 91.0
+#define V_SIDE 0.4
+#define T_EDGE 500e-12
+#define BITRATE 480e6
+#define UI (1.0 / BITRATE)
+#define DT 1e-12
+#define NBITS 300
+#define SETTLE_BITS 60
+#define BIN_W 10e-12
+#define NBINS 256
+#define PI_D 3.14159265358979323846
+
+typedef struct {
+    int K;
+    double Linv[3][3];
+    double Cmid[3][3];
+    double Cend[3][3];
+    double Rseg;
+    double Gseg;
+} Ladder;
+
+typedef struct {
+    double eyeH;
+    double eyeW;
+    double nextPeak;
+} Result;
+
+static double g_next_peak; /* FIX: running NEXT peak */
+
+static int inv_n(int n, const double a[3][3], double o[3][3])
+{
+    double m[3][6];
+    int i, j, k, p;
+    for (i = 0; i < 3; i++)
+        for (j = 0; j < 3; j++)
+            o[i][j] = 0.0;
+    for (i = 0; i < n; i++)
+        for (j = 0; j < 2 * n; j++)
+            m[i][j] = (j < n) ? a[i][j] : ((j - n == i) ? 1.0 : 0.0);
+    for (k = 0; k < n; k++) {
+        p = k;
+        for (i = k + 1; i < n; i++)
+            if (fabs(m[i][k]) > fabs(m[p][k]))
+                p = i;
+        if (fabs(m[p][k]) < 1e-300)
+            return -1;
+        if (p != k)
+            for (j = 0; j < 2 * n; j++) {
+                double t = m[k][j];
+                m[k][j] = m[p][j];
+                m[p][j] = t;
+            }
+        {
+            double d = m[k][k];
+            for (j = 0; j < 2 * n; j++)
+                m[k][j] /= d;
+        }
+        for (i = 0; i < n; i++)
+            if (i != k) {
+                double f = m[i][k];
+                for (j = 0; j < 2 * n; j++)
+                    m[i][j] -= f * m[k][j];
+            }
+    }
+    for (i = 0; i < n; i++)
+        for (j = 0; j < n; j++)
+            o[i][j] = m[i][n + j];
+    return 0;
+}
+
+static void build(Ladder *ld, int K, double R, double G)
+{
+    double Lm[3][3] = {{0}};
+    double Cm[3][3] = {{0}};
+    double Ls[3][3] = {{0}};
+    double Cs[3][3] = {{0}};
+    double Ch[3][3] = {{0}};
+    int i, j;
+    ld->K = K;
+    Lm[0][0] = L_SELF;
+    Lm[1][1] = L_SELF;
+    Lm[0][1] = Lm[1][0] = L_MUT;
+    Cm[0][0] = C_GND + C_MUT + (K == 3 ? CV_MUT : 0.0);
+    Cm[1][1] = C_GND + C_MUT;
+    Cm[0][1] = Cm[1][0] = -C_MUT;
+    if (K == 3) {
+        Lm[2][2] = L_SELF;
+        Lm[0][2] = Lm[2][0] = LV_MUT;
+        Cm[2][2] = C_GND + CV_MUT;
+        Cm[0][2] = Cm[2][0] = -CV_MUT;
+    }
+    for (i = 0; i < K; i++)
+        for (j = 0; j < K; j++) {
+            Ls[i][j] = Lm[i][j] * DZ;
+            Cs[i][j] = Cm[i][j] * DZ;
+            Ch[i][j] = Cm[i][j] * DZ * 0.5;
+        }
+    inv_n(K, Ls, ld->Linv);
+    inv_n(K, Cs, ld->Cmid);
+    inv_n(K, Ch, ld->Cend);
+    ld->Rseg = R * DZ;
+    ld->Gseg = G * DZ;
+}
+
+static double level_at(const int *bits, double t)
+{
+    long k = (long)floor(t / UI);
+    int cur, prev;
+    double tau, s;
+    if (k < 0)
+        k = 0;
+    if (k > NBITS)
+        k = NBITS;
+    cur = bits[k];
+    prev = (k > 0) ? bits[k - 1] : cur;
+    tau = t - (double)k * UI;
+    if (tau < T_EDGE) {
+        s = 0.5 - 0.5 * cos(PI_D * tau / T_EDGE);
+        return prev + (cur - prev) * s;
+    }
+    return (double)cur;
+}
+
+static Result simulate(int K, double R, double G)
+{
+    static double I[3][NSEG];
+    static double V[3][NSEG + 1];
+    static double hpos[NBINS], hneg[NBINS], eh[NBINS];
+    static int bits[NBITS + 1];
+    Ladder ld;
+    Result res;
+    unsigned s = 0x7Fu;
+    long n, nsteps;
+    double td;
+    int b, i, j, seg, nn;
+    memset(I, 0, sizeof I);
+    memset(V, 0, sizeof V);
+    g_next_peak = 0.0; /* FIX: reset */
+    for (b = 0; b < NBINS; b++) {
+        hpos[b] = 1e9;
+        hneg[b] = -1e9;
+    }
+    for (b = 0; b <= NBITS; b++) {
+        unsigned nb = ((s >> 6) ^ (s >> 5)) & 1u;
+        s = ((s << 1) | nb) & 0x7Fu;
+        bits[b] = nb ? 1 : -1;
+    }
+    build(&ld, K, R, G);
+    td = LEN_M * sqrt((L_SELF - L_MUT) * (C_GND + 2.0 * C_MUT));
+    nsteps = (long)((NBITS * UI + td + 1e-9) / DT);
+    for (n = 0; n < nsteps; n++) {
+        double t = (double)n * DT;
+        double lev = level_at(bits, t);
+        double vs[3] = {V_SIDE * lev, -V_SIDE * lev, 0.0};
+        double rs[3] = {R_SRC, R_SRC, R_VICT};
+        double load[3] = {0.0, 0.0, 0.0};
+        double ip;
+        for (seg = 0; seg < NSEG; seg++) {
+            double rhs[3], dI[3];
+            for (i = 0; i < K; i++)
+                rhs[i] = (V[i][seg] - V[i][seg + 1]) - ld.Rseg * I[i][seg];
+            for (i = 0; i < K; i++) {
+                double d = 0.0;
+                for (j = 0; j < K; j++)
+                    d += ld.Linv[i][j] * rhs[j];
+                dI[i] = d;
+            }
+            for (i = 0; i < K; i++)
+                I[i][seg] += DT * dI[i];
+        }
+        if (K >= 2) {
+            ip = (V[0][NSEG] - V[1][NSEG]) / R_DIFF_TERM;
+            load[0] = ip;
+            load[1] = -ip;
+        }
+        if (K == 3)
+            load[2] = V[2][NSEG] / R_VICT;
+        for (nn = 0; nn <= NSEG; nn++) {
+            double inj[3], dv[3];
+            int end = (nn == 0 || nn == NSEG);
+            double g = end ? 0.5 * ld.Gseg : ld.Gseg;
+            double (*Ci)[3] = end ? ld.Cend : ld.Cmid;
+            for (i = 0; i < K; i++) {
+                double Iin = (nn == 0) ? (vs[i] - V[i][0]) / rs[i]
+                                       : I[i][nn - 1];
+                double Iout = (nn == NSEG) ? load[i] : I[i][nn];
+                inj[i] = Iin - Iout - g * V[i][nn];
+            }
+            for (i = 0; i < K; i++) {
+                double sum = 0.0;
+                for (j = 0; j < K; j++)
+                    sum += Ci[i][j] * inj[j];
+                dv[i] = DT * sum;
+            }
+            for (i = 0; i < K; i++)
+                V[i][nn] += dv[i];
+        }
+        if (K == 3) {
+            double a = fabs(V[2][0]);
+            if (a > g_next_peak) g_next_peak = a; /* FIX: accumulate peak */
+        }
+        {
+            double u = t - td;
+            if (u >= 0.0) {
+                long kk = (long)floor(u / UI);
+                if (kk >= SETTLE_BITS && kk < NBITS - 1) {
+                    double ph = u - (double)kk * UI;
+                    int bin = (int)(ph / BIN_W);
+                    double vd = V[0][NSEG] - V[1][NSEG];
+                    if (bin >= NBINS)
+                        bin = NBINS - 1;
+                    if (bits[kk] > 0) {
+                        if (vd < hpos[bin])
+                            hpos[bin] = vd;
+                    } else {
+                        if (vd > hneg[bin])
+                            hneg[bin] = vd;
+                    }
+                }
+            }
+        }
+    }
+    res.nextPeak = g_next_peak; /* FIX: report the accumulated peak */
+    for (b = 0; b < NBINS; b++)
+        eh[b] = (hpos[b] < 1e8 && hneg[b] > -1e8) ? hpos[b] - hneg[b] : 0.0;
+    {
+        int lo = (int)(0.4 * UI / BIN_W);
+        int hi = (int)(0.6 * UI / BIN_W);
+        int best, left, right;
+        if (hi >= NBINS)
+            hi = NBINS - 1;
+        best = lo;
+        for (b = lo; b <= hi; b++)
+            if (eh[b] > eh[best])
+                best = b;
+        res.eyeH = eh[best];
+        if (eh[best] > 0.0) {
+            left = best;
+            while (left > 0 && eh[left - 1] > 0.0)
+                left--;
+            right = best;
+            while (right < NBINS - 1 && eh[right + 1] > 0.0)
+                right++;
+            res.eyeW = (double)(right - left + 1) * BIN_W;
+        } else {
+            res.eyeW = 0.0;
+        }
+    }
+    return res;
+}
+
+int main(int argc, char **argv)
+{
+    int next = 0, lossless = 0, a;
+    double R, G;
+    Result r;
+    for (a = 1; a < argc; a++) {
+        if (strcmp(argv[a], "next") == 0)
+            next = 1;
+        else if (strcmp(argv[a], "lossless") == 0)
+            lossless = 1;
+        else {
+            fprintf(stderr, "usage: %s [next] [lossless]\n", argv[0]);
+            return 1;
+        }
+    }
+    R = lossless ? 0.0 : R_EFF;
+    G = lossless ? 0.0 : G_EFF;
+    if (next) {
+        r = simulate(3, R, G);
+        printf("NEXT_DB=%.2f\n",
+               20.0 * log10((r.nextPeak > 1e-15 ? r.nextPeak : 1e-15) / V_SIDE));
+    } else {
+        r = simulate(2, R, G);
+        printf("EYE_HEIGHT_MV=%.1f\n", r.eyeH * 1000.0);
+        printf("EYE_WIDTH_NS=%.3f\n", r.eyeW * 1e9);
+    }
+    return 0;
+}
