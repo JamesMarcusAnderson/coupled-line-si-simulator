@@ -1,0 +1,11 @@
+Makefile
+test.sh
+autonomy/gate.py
+autonomy/derive.py
+autonomy/config.json
+autonomy/protected.txt
+autonomy/protected.sha256
+autonomy/fixtures/bad/sisim.c
+autonomy/fixtures/good/AUTONOMY.md
+autonomy/fixtures/protected/test.sh
+autonomy/fixtures/selfedit/autonomy/loop.py

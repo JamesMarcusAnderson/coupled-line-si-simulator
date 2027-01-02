@@ -14,3 +14,5 @@ clean:
 	rm -f sisim
 
 .PHONY: all test clean
+autonomy:
+	sh autonomy/run.sh
