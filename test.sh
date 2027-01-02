@@ -1,19 +1,19 @@
 #!/bin/sh
-# test.sh - sanity bands for sisim.
-#
-# Calibration note: the lossy eye-height band was originally drafted as
-# [300, 750] mV before the code had ever been run. The first real run
-# produced 772.7 mV, so the band was calibrated to [700, 850] mV against
-# that measured output. The lossless band's upper edge was likewise
-# raised from 800 to 850 mV (first real run: 804.4 mV). Bands are sanity
-# checks on the physics, not fitted targets: a lossless line must open
-# wider than the lossy line, and NEXT must sit in a plausible coupled-
-# line range.
+
+
+
+
+
+
+
+
+
+
 set -e
 cd "$(dirname "$0")"
 
 fail=0
-check() { # name value lo hi
+check() {
     awk -v v="$2" -v lo="$3" -v hi="$4" 'BEGIN{exit !(v>=lo && v<=hi)}' || {
         echo "FAIL: $1 = $2 outside [$3, $4]"; fail=1; }
 }

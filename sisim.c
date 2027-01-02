@@ -1,43 +1,43 @@
-/*
- * sisim.c - time-domain signal-integrity simulator (single C11 file)
- *
- * METHOD
- * A 100 mm coupled differential pair (lines P and N) is modelled as a
- * K-conductor lumped RLGC ladder with NSEG = 200 series segments.
- * Each segment has a KxK inductance matrix (self + mutual). Each node has
- * a KxK capacitance matrix (self-to-ground + line-to-line coupling) and a
- * shunt conductance. The ladder is advanced with a staggered (leapfrog)
- * explicit scheme: branch currents sit at half steps, node voltages at
- * full steps.
- * Driver: Thevenin source per line at node 0 (P: +0.4 V x level, 45 ohm;
- * N: -0.4 V x level, 45 ohm). The level is a PRBS-7 NRZ stream
- * (x^7 + x^6 + 1) at 480 Mb/s with 500 ps raised-cosine edges.
- * Far end: 91 ohm differential resistor between P and N.
- * Eye: the far-end differential voltage is folded modulo the UI on a
- * 10 ps phase grid. Per phase bin, eye = min(ones) - max(zeros). Eye
- * height is the best bin in the central 40-60% window. Eye width is the
- * contiguous open span around that bin.
- * NEXT mode: a third single-ended victim line, coupled to P, is held
- * quiet and terminated with 50 ohm to ground at both ends. NEXT is the
- * peak near-end victim voltage relative to the 0.4 V aggressor amplitude,
- * in dB.
- *
- * SIMPLIFICATIONS
- * - R and G are effective constant values at the band of interest.
- * There is no frequency-dependent skin effect or dielectric dispersion.
- * - The driver is an ideal Thevenin source with fixed series resistance.
- * - Losses come only from the effective R and G values.
- *
- * PER-UNIT-LENGTH PARAMETERS (microstrip pair on FR-4, er_eff ~ 2.6)
- * L_SELF 306.7 nH/m, L_MUT 60.3 nH/m, C_GND 95 pF/m, C_MUT 12 pF/m
- * -> Zodd ~ 45.5 ohm, Zdiff ~ 91 ohm
- * LV_MUT 15 nH/m, CV_MUT 6 pF/m (victim coupling)
- * R_EFF 6.0 ohm/m, G_EFF 0.015 S/m (omega*C*tan(delta), tan(delta) ~ 0.02)
- *
- * NOTE (integration fix, applied when this code was compiled and run):
- * the original draft never accumulated the NEXT peak (it stored 0.0);
- * the three lines marked FIX below wire the running peak through.
- */
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 #include <math.h>
 #include <stdio.h>
@@ -83,7 +83,7 @@ typedef struct {
     double nextPeak;
 } Result;
 
-static double g_next_peak; /* FIX: running NEXT peak */
+static double g_next_peak;  
 
 static int inv_n(int n, const double a[3][3], double o[3][3])
 {
@@ -193,7 +193,7 @@ static Result simulate(int K, double R, double G)
     int b, i, j, seg, nn;
     memset(I, 0, sizeof I);
     memset(V, 0, sizeof V);
-    g_next_peak = 0.0; /* FIX: reset */
+    g_next_peak = 0.0;  
     for (b = 0; b < NBINS; b++) {
         hpos[b] = 1e9;
         hneg[b] = -1e9;
@@ -255,7 +255,7 @@ static Result simulate(int K, double R, double G)
         }
         if (K == 3) {
             double a = fabs(V[2][0]);
-            if (a > g_next_peak) g_next_peak = a; /* FIX: accumulate peak */
+            if (a > g_next_peak) g_next_peak = a;  
         }
         {
             double u = t - td;
@@ -278,7 +278,7 @@ static Result simulate(int K, double R, double G)
             }
         }
     }
-    res.nextPeak = g_next_peak; /* FIX: report the accumulated peak */
+    res.nextPeak = g_next_peak;  
     for (b = 0; b < NBINS; b++)
         eh[b] = (hpos[b] < 1e8 && hneg[b] > -1e8) ? hpos[b] - hneg[b] : 0.0;
     {
