@@ -8,7 +8,7 @@ sisim: sisim.c
 	$(CC) $(CFLAGS) -o $@ sisim.c $(LDLIBS)
 
 test: sisim
-	./test.sh
+	sh ./test.sh
 
 clean:
 	rm -f sisim
